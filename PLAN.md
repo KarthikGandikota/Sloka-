@@ -39,20 +39,19 @@ Listener / Creator
 
 ### Current repo state
 
-The project is a fresh Android Studio Compose template:
+Phase 0 foundation is in place:
 
 | Item | Value |
 | --- | --- |
 | App name | Sloka |
 | Package | `com.example.sloka` |
-| UI | Jetpack Compose + Material 3 |
+| UI | Jetpack Compose + Material 3, saffron theme, navigation shell |
 | Min SDK | 31 |
 | Target / compile SDK | 36 |
-| Backend | None yet |
-| Auth | None yet |
-| Theme | Default purple, dynamic color on |
-
-We keep this Android + Kotlin + Compose stack and add Firebase, navigation, and the saffron theme.
+| Backend | Firebase project `sloka-840b2` wired (Auth + Firestore) |
+| Auth | Placeholder screens only |
+| Theme | Saffron `#FF7A1A`, warm background, dynamic color off |
+| Icon | Golden Sunrise Book logo |
 
 ---
 
@@ -77,7 +76,7 @@ These close the gaps in the original idea so the first build stays consistent.
 | Early / late | Before window: **Notify me**. After end: session moves to Past | Requested |
 | Meet link visibility | Hidden until the join window | Stops link sharing and early drop-in |
 | Reminders | Push notification at start (and 10 minutes before, optional) | Requested |
-| Color | Saffron `#F4C430` as primary brand color | Requested |
+| Color | Saffron `#FF7A1A` as primary brand color | Requested; kesari saffron, not gold-yellow |
 | Language | English UI in v1; copy ready for later Hindi/regional strings | Keep v1 shippable |
 
 ### Role behavior
@@ -273,15 +272,15 @@ Creator home
 
 ## 6. Visual design
 
-Primary brand color: **Saffron `#F4C430`**
+Primary brand color: **Saffron `#FF7A1A`**
 
-`#F4C430` is a bright gold-saffron. White text on it fails contrast. Use deep brown/ink text on saffron surfaces.
+`#FF7A1A` is kesari saffron. `#F4C430` reads as gold-yellow and is not used. White text on saffron is weak, so use deep brown/ink text on saffron surfaces.
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| Saffron | `#F4C430` | Primary buttons, header, live chip |
-| Saffron dark | `#C49212` | Pressed state, icons on light bg |
-| Cream | `#FFF8E7` | App background |
+| Saffron | `#FF7A1A` | Primary buttons, header, live chip |
+| Saffron dark | `#E05E00` | Pressed state, icons on light bg |
+| Cream | `#FFF4EB` | App background |
 | Ink | `#2B2118` | Primary text |
 | Muted ink | `#6B5E4E` | Secondary text |
 | White | `#FFFFFF` | Cards |
@@ -797,10 +796,10 @@ We implement in this order so each phase is usable.
 
 ### Phase 0 — Foundation
 
-- Saffron theme, disable dynamic color
-- Navigation shell
-- Firebase project wiring
-- Empty Home / Login placeholders
+- [x] Saffron theme, disable dynamic color
+- [x] Navigation shell
+- [x] Firebase project wiring
+- [x] Empty Home / Login placeholders
 
 **Done when:** app opens with saffron branding and Firebase connected.
 
@@ -910,7 +909,7 @@ Recommended defaults if we start immediately:
 
 When you say go, Phase 0 + Phase 1 start in this repo:
 
-1. Saffron theme (`#F4C430`) and cream background
+1. Saffron theme (`#FF7A1A`) and warm background
 2. Navigation: Splash → Login → OTP → Role → Home
 3. Firebase dependencies
 4. Placeholder Home with Live / Upcoming
@@ -930,4 +929,4 @@ Sloka is a saffron-themed Android app for scheduled devotional talks. Users sign
 
 **Paid when needed:** Firebase Blaze card, SMS OTP, Play $25, longer Meet calls on the host Google account.
 
-Next step: confirm the open choices in section 20, then start Phase 0 in this project.
+Next step: Phase 1 auth — email OTP, profile, and Creator / Listener role.

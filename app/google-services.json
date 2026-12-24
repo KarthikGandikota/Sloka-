@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282073799470",
+    "project_id": "sloka-840b2",
+    "storage_bucket": "sloka-840b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282073799470:android:31c14ff706326ea56eb8bf",
+        "android_client_info": {
+          "package_name": "com.example.sloka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1_E3VGksSXbsR3dFMvhFYjRmuHm1gHF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
